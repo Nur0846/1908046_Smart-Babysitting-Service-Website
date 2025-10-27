@@ -1,0 +1,87 @@
+*::selection{
+    background:var(--red);
+    color:#fff;
+  }
+* {
+    font-family: 'Font Name', sans-serif;
+  }
+
+section{
+    min-height: 80vh;
+    padding:0 3%;
+    padding-top: 5rem;
+    padding-bottom: 9rem;
+  }
+
+.background{
+    background:url(background.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+.home{
+    display: flex;
+    align-items: center;
+  }
+
+  .home .content h1{
+  
+    font-size: 5rem;
+    color:var(--red);
+  }
+  
+  .home .content h3{
+    font-size: 3rem;
+    color:#333;
+  }
+  
+  .home .content p{
+    font-size: 1.7rem;
+    color:#666;
+    padding:1rem 0;
+    text-transform: none;
+  }
+  .home .image img {
+    width: 42vw;
+    position: relative;
+    top: calc(-1rem - 60px);
+  }
+  
+  .btn{
+    display: inline-block;
+    margin-top: 1rem;
+    padding:.7rem 3rem;
+    border-radius: 5rem;
+    background:var(--red);
+    color:#fff;
+    font-size: 2rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    
+  }
+  
+  .btn:hover{
+    background:#333;
+  }
+
+  @media (max-width:768px){
+    .home .image img{
+        display: none;
+      }
+    
+      .home .content{
+        text-align: center;
+      }
+    
+      .home .content h1{
+        font-size: 3.5rem;
+        margin-top: 20rem; 
+      }
+    
+      .home .content h3{
+        font-size: 2.5rem;
+      }
+    
+      .home .content p{
+        font-size: 1.5rem;
+      }
+    }    

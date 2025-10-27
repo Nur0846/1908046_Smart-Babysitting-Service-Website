@@ -1,0 +1,101 @@
+/* rateus.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Global styles */
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background-image: url('card-bg2.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  main {
+    max-width: 800px;
+    padding: 20px;
+    background-color: #12115c;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid black;
+  }
+  
+  form {
+    margin-top: 20px;
+    background-color: lightslategray;
+    padding: 20px;
+    border: 1px solid black;
+  }
+  
+  .rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .rating input[type="radio"] {
+    display: none;
+  }
+  
+  .rating label {
+    font-size: 0;
+    color: white;
+    cursor: pointer;
+    transition: color 0.4s;
+    margin-right: 6px; 
+  }
+  
+  .rating label:before {
+    content: "\2605";
+    font-size: 30px;
+  }
+  
+  .rating label:hover,
+  .rating label:hover ~ label,
+  .rating input[type="radio"]:checked ~ label {
+    color: orange;
+  }
+  
+  .comment label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .comment textarea {
+    width: 100%;
+    padding: 10px;
+    resize: vertical;
+  }
+  
+  button[type="submit"] {
+    background-color: rgb(1, 69, 70);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: rgb(110, 107, 102);
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 600px) {
+    main {
+      padding: 10px;
+    }
+  
+    .rating label:before {
+      font-size: 24px;
+    }
+  }
+  
